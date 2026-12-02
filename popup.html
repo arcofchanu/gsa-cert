@@ -1,0 +1,49 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <img src="icons/icon48.png" alt="" width="26" height="26">
+      <span>CERTIFICATE <b>→</b> PDF</span>
+    </div>
+    <i class="pixels" aria-hidden="true"></i>
+  </header>
+
+  <main>
+    <p class="hint"><span class="tag">GRAY SWAN ARENA</span> Click <b>VIEW</b> on a certificate first, then:</p>
+
+    <button id="auto" class="primary">Save certificate as PDF</button>
+    <button id="pick" class="secondary">Select it myself <span class="pref">(preferred)</span></button>
+
+    <label class="field">
+      <span class="lbl">File name</span>
+      <span class="name"><input id="filename" type="text" spellcheck="false"><em>.pdf</em></span>
+    </label>
+
+    <label class="field">
+      <span class="lbl">Layout</span>
+      <select id="layout">
+        <option value="portrait">Portrait · certificate + details below</option>
+        <option value="cert">Certificate only</option>
+      </select>
+    </label>
+
+    <div class="rows">
+      <label class="row"><span class="lbl">Watermark</span><input id="watermark" type="checkbox" class="toggle"></label>
+      <label class="row"><span class="lbl">Ask where to save</span><input id="saveAs" type="checkbox" class="toggle"></label>
+    </div>
+
+    <div id="status" role="status"></div>
+  </main>
+
+  <footer>
+    <span id="version"></span>
+    <span><kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd> quick save</span>
+  </footer>
+  <script src="popup.js"></script>
+</body>
+</html>

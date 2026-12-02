@@ -1,0 +1,42 @@
+{
+  "manifest_version": 3,
+  "name": "GSA Certificate to PDF",
+  "version": "1.6.2",
+  "description": "Saves the certificate that opens when you click 'View' as a PDF file, in one click.",
+  "minimum_chrome_version": "116",
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Save certificate as PDF",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "debugger",
+    "downloads",
+    "offscreen",
+    "storage"
+  ],
+  "commands": {
+    "save-certificate": {
+      "suggested_key": {
+        "default": "Alt+Shift+P"
+      },
+      "description": "Save the open certificate as PDF"
+    }
+  }
+}
